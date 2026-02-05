@@ -171,6 +171,8 @@ address {
   letter-spacing: 0.04em;
   border-radius: 4px;
   padding: 16px 32px;
+  display: block;
+  margin: 0 auto;
 }
 
 .hero-section__button:hover,
@@ -227,6 +229,7 @@ address {
   background-color: var(--white);
   text-align: center;
   width: 264px;
+  border-radius: 0 0 4px 4px;
 }
 
 .team-card-content {
@@ -274,4 +277,15 @@ address {
   letter-spacing: 0.02em;
   color: var(--cloud);
   max-width: 264px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  border: 0;
 }
